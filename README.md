@@ -16,34 +16,50 @@
 
 <table>
   <tr>
-    <td width="28%" align="center" valign="middle">
-      <img src="assets/profile.jpg" width="185" style="border-radius:12px" alt="Shelema Ageri" />
+    <td width="30%" align="center" valign="top">
+      <br/>
+      <img src="assets/profile.jpg" width="190" style="border-radius:16px" alt="Shelema Ageri" />
+      <br/><br/>
+      <strong>Shelema Ageri</strong><br/>
+      <sub>Full-Stack Developer · AI Enthusiast</sub>
       <br/><br/>
       <img src="https://komarev.com/ghpvc/?username=Shelema-bot&style=flat-square&color=7C3AED&label=Profile+Views" alt="Profile views" />
+      <br/><br/>
+      <a href="https://shelema-ageri-portfolio-versio-1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=vercel&logoColor=white" /></a>
+      <a href="https://github.com/Shelema-bot"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+      <a href="https://bedo-academy-7unk.vercel.app/"><img src="https://img.shields.io/badge/Bedo_Academy-2563EB?style=flat-square&logo=vercel&logoColor=white" /></a>
     </td>
-    <td width="72%" valign="middle">
+    <td width="70%" valign="top">
+<br/>
 
-### Hi, I'm Shelema 👋
+## 👨‍💻 About Me
 
-I'm a Computer Science student at **Haramaya University**, building full-stack web applications, REST APIs, and AI-powered tools. I enjoy turning ideas into working software — from clean frontends to intelligent backends.
+I'm **Shelema Ageri**, a Computer Science student at **Haramaya University, Ethiopia**. I build full-stack web applications, REST APIs, and AI-powered tools — with a focus on creating software that solves real problems for real people.
+
+My work spans the full development stack: from crafting pixel-perfect, responsive frontends in **React** and **Tailwind CSS**, to designing scalable **Node.js** backends, to training and deploying **deep learning models** with TensorFlow and OpenCV. I'm drawn to projects where technology creates meaningful impact — which is why I built **[Bedo Academy](https://bedo-academy-7unk.vercel.app/)**, an educational platform serving Ethiopian students from Grade 1 through university.
+
+Outside web development, I explore **computer vision** — I've worked on Ethiopian banknote recognition using MobileNetV2 and YOLOv8, and I'm actively deepening my skills in model optimization and deployment.
+
+---
+
+**What I bring to every project:**
+
+- 🏗️ &nbsp;**End-to-end ownership** — from UI design to API architecture to deployment
+- 🎯 &nbsp;**Problem-first thinking** — I build what's needed, not what's impressive
+- 📐 &nbsp;**Clean code** — readable, maintainable, and built to last
+- 🚀 &nbsp;**Shipping mindset** — I get things live, then iterate
+
+---
 
 | | |
 |---|---|
-| 🎓 | CS student at **Haramaya University** |
+| 🎓 | **Haramaya University** — B.Sc. Computer Science |
 | 🌍 | Based in **Ethiopia** |
-| 🔭 | Currently building **[Bedo Academy](https://bedo-academy-7unk.vercel.app/)** — an EdTech platform |
-| 🌱 | Currently learning **TypeScript**, **Next.js**, and **advanced ML techniques** |
-| 🤖 | Exploring **computer vision** and **deep learning** |
-| 💡 | Passionate about building **impactful software** for real-world problems |
-| 💬 | Ask me about **React, Node.js, Python, TensorFlow, or AI projects** |
-| 📫 | Reach me at **[my portfolio](https://shelema-ageri-portfolio-versio-1.vercel.app/)** |
-| ⚡ | Fun fact: **I build tools that help Ethiopian students learn better** |
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://shelema-ageri-portfolio-versio-1.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shelema-bot)
-[![Bedo Academy](https://img.shields.io/badge/Bedo%20Academy-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://bedo-academy-7unk.vercel.app/)
+| 🔭 | Currently building **[Bedo Academy](https://bedo-academy-7unk.vercel.app/)** |
+| 🌱 | Currently learning **TypeScript · Next.js · Docker · PostgreSQL** |
+| 💬 | Ask me about **React, Node.js, Python, TensorFlow** |
+| 📫 | **[shelema-ageri-portfolio-versio-1.vercel.app](https://shelema-ageri-portfolio-versio-1.vercel.app/)** |
+| ⚡ | Fun fact: I built an EdTech platform used by Ethiopian students |
 
   </td>
   </tr>
