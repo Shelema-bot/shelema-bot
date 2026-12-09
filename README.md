@@ -1,140 +1,185 @@
+# 👋 Hi, I'm Shelema Ageri
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07111F,40:102A43,100:00B4D8&text=SHELEMA%20AGERI&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=17&descAlignY=58" width="100%" />
+# SHELEMA AGERI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile;Full-Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Reality" />
+### Full-Stack Developer | Computer Science Student
+
+Building digital experiences, intelligent applications, and practical solutions through technology.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://shelema-ageri-portfolio-versio-1.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Shelema--bot-181717?style=for-the-badge&logo=github)](https://github.com/Shelema-bot)
 
 </div>
 
 ---
 
-## 👋 Hello, I'm Shelema Ageri!
+## 🚀 About Me
 
-<table>
-<tr>
-<td width="65%" valign="middle">
+I'm a Computer Science student at **Haramaya University** with an interest in full-stack development, software engineering, artificial intelligence, and computer vision.
 
-I'm a developer interested in technology, software engineering, and creating practical digital solutions.
+I enjoy transforming ideas into practical digital products by building responsive web applications, backend services, and intelligent software solutions.
 
-- 💻 Full-Stack Web Development
-- 🤖 Artificial Intelligence & Machine Learning
-- 🔍 Computer Vision
-- 🚀 Building practical software projects
-- 🌱 Always learning and improving my skills
+My goal is to develop useful, reliable, and user-friendly technology that solves real-world problems.
 
-🌐 **Portfolio:** [Visit My Website](https://shelema-ageri-portfolio-versio-1.vercel.app/)
-
-</td>
-<td width="35%" align="center">
-
-<img src="./assets/profile.jpg" width="220" alt="Shelema Ageri profile photo" />
-
-**Developer | Creator | Innovator**
-
-</td>
-</tr>
-</table>
+- 💻 Interested in full-stack web development.
+- 🤖 Exploring artificial intelligence and computer vision.
+- 🌐 Building modern and responsive web applications.
+- 📚 Continuously learning new technologies.
+- 🚀 Focused on creating meaningful software projects.
 
 ---
 
-## ⚡ TECHNOLOGY STACK
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### Frontend Development
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Responsive Design](https://img.shields.io/badge/Responsive%20Design-6C63FF?style=flat-square)
+
+### Backend Development
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square)
+
+### Artificial Intelligence & Computer Vision
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+### Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square)
+
+---
+
+## 🌟 Featured Projects
+
+### 🥇 1. Bedo Academy — Educational Learning Platform
 
 <div align="center">
 
-### Languages
+[![Bedo Academy](https://img.shields.io/badge/Visit-Bedo%20Academy-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://bedo-academy-7unk.vercel.app/)
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,cpp,html,css&theme=dark" />
+</div>
 
-### Web Development
+**Bedo Academy** is an educational platform designed to make learning resources more accessible to Ethiopian students.
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind&theme=dark" />
+**Key features:**
 
-### AI & Computer Vision
+- Ethiopian curriculum-based learning for Grades 1–12.
+- University-level Computer Science learning resources.
+- Recorded lessons and educational materials.
+- Notes, quizzes, and assignments.
+- Interactive learning features.
+- Accessible online learning experience.
 
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark" />
+**Project:** [Open Bedo Academy](https://bedo-academy-7unk.vercel.app/)
 
-### Tools & Databases
+---
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mongodb,mysql&theme=dark" />
+### 🛒 2. Tech Electronics E-commerce
+
+A web-based electronics shopping project designed to provide an online shopping experience for technology products.
+
+**Focus areas:**
+
+- Product presentation.
+- Responsive user interface.
+- E-commerce application development.
+- Modern web technologies.
+
+**Repository:** [Tech Electronics E-commerce](https://github.com/Shelema-bot/tech-electronics-ecommerce)
+
+---
+
+### 💵 3. Ethiopian Birr Recognition System
+
+An experimental AI-powered computer vision project designed to recognize Ethiopian banknote denominations and support multiple-note detection.
+
+**Technologies:**
+
+- Python
+- TensorFlow / Keras
+- MobileNetV2
+- YOLOv8
+- OpenCV
+- PySide6
+- NumPy
+- Scikit-learn
+
+**Project focus:**
+
+- Ethiopian banknote image classification.
+- Object detection for multiple banknotes.
+- Computer vision processing.
+- Desktop application development.
+- Recognition results and denomination counting.
+
+---
+
+### 🤖 4. Shelema Smart Bot
+
+An additional software project exploring chatbot and intelligent application development.
+
+**Repository:** [Shelema Smart Bot](https://github.com/Shelema-bot/shelema-smart-bot)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Shelema-bot&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 🌐 Connect With Me
 
 <div align="center">
 
-<a href="https://github.com/Shelema-bot/tech-electronics-ecommerce">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Shelema-bot&repo=tech-electronics-ecommerce&theme=tokyonight&hide_border=true" alt="Tech Electronics E-commerce" />
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://shelema-ageri-portfolio-versio-1.vercel.app/)
 
-</div>
-
-### 🛒 Tech Electronics E-commerce
-
-An electronics e-commerce project focused on online shopping.
-
-**Technology:** JavaScript
-
-[View Repository](https://github.com/Shelema-bot/tech-electronics-ecommerce)
-
-### 🤖 Ethiopian Birr Recognition System
-
-An AI-powered computer vision project designed to recognize Ethiopian banknote denominations and detect multiple notes.
-
-**Technologies:** Python · TensorFlow · YOLOv8 · OpenCV
-
-### 💡 Smart Bot
-
-A software project exploring intelligent applications and automation.
-
-**Repository:** Private
-
----
-
-## 📊 GITHUB DASHBOARD
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Shelema-bot&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shelema-bot)
 
 </div>
 
 ---
 
-## 📈 CONTRIBUTION ACTIVITY
-
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&bg_color=0d1117&color=00b4d8&line=00b4d8&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+### 💡 Turning ideas into meaningful digital solutions.
+
+**Thanks for visiting my profile!**
 
 </div>
-
----
-
-## 🤝 LET'S CONNECT
-
-<div align="center">
-
-<a href="https://github.com/Shelema-bot">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-</a>
-
-<a href="https://shelema-ageri-portfolio-versio-1.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-00B4D8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website" />
-</a>
-
-<br/><br/>
-
-**Building today. Innovating tomorrow.**
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00B4D8,50:102A43,100:07111F&section=footer" width="100%" />
