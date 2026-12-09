@@ -73,39 +73,58 @@ I'm a Computer Science student at **Haramaya University**. I enjoy turning ideas
 
 <div align="center">
 
-## ⚡ TECHNOLOGY STACK
+## ⚡ TECHNOLOGY STACK & SKILL LEVELS
 
-<sub>Technologies and tools I use or explore in my projects.</sub>
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=js,python,cpp,html,css&theme=dark" alt="JavaScript, Python, C++, HTML and CSS" />
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" />
-
-<sub>React · HTML5 · CSS3 · Responsive Design</sub>
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express" />
-
-<sub>Node.js · Express.js · REST APIs</sub>
-
-### AI & Computer Vision
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,opencv&theme=dark" alt="Python, TensorFlow and OpenCV" />
-
-<sub>TensorFlow · Keras · MobileNetV2 · YOLOv8 · OpenCV · NumPy · Scikit-learn</sub>
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Git, GitHub, VS Code and Vercel" />
-
-<sub>Git · GitHub · VS Code · Vercel · Streamlit · PySide6</sub>
+<sub>My current self-assessed familiarity with the technologies I use and explore. These percentages are personal estimates, not formal test scores.</sub>
 
 </div>
+
+### 💻 Programming Languages
+
+| Technology |                                                                  Current level |
+| ---------- | -----------------------------------------------------------------------------: |
+| JavaScript | ![JavaScript 75%](https://img.shields.io/badge/75%25-7C3AED?style=flat-square) |
+| Python     |     ![Python 75%](https://img.shields.io/badge/75%25-7C3AED?style=flat-square) |
+| HTML5      |      ![HTML5 90%](https://img.shields.io/badge/90%25-7C3AED?style=flat-square) |
+| CSS3       |       ![CSS3 85%](https://img.shields.io/badge/85%25-7C3AED?style=flat-square) |
+| C++        |        ![C++ 55%](https://img.shields.io/badge/55%25-7C3AED?style=flat-square) |
+
+### 🎨 Frontend Development
+
+| Technology        |                                                                         Current level |
+| ----------------- | ------------------------------------------------------------------------------------: |
+| React             |             ![React 75%](https://img.shields.io/badge/75%25-2563EB?style=flat-square) |
+| Responsive Design | ![Responsive Design 80%](https://img.shields.io/badge/80%25-2563EB?style=flat-square) |
+
+### ⚙️ Backend Development
+
+| Technology |                                                                  Current level |
+| ---------- | -----------------------------------------------------------------------------: |
+| Node.js    |    ![Node.js 65%](https://img.shields.io/badge/65%25-0D9488?style=flat-square) |
+| Express.js | ![Express.js 60%](https://img.shields.io/badge/60%25-0D9488?style=flat-square) |
+| REST APIs  |  ![REST APIs 65%](https://img.shields.io/badge/65%25-0D9488?style=flat-square) |
+
+### 🤖 AI & Computer Vision
+
+| Technology         |                                                                     Current level |
+| ------------------ | --------------------------------------------------------------------------------: |
+| TensorFlow / Keras |    ![TensorFlow 60%](https://img.shields.io/badge/60%25-059669?style=flat-square) |
+| MobileNetV2        |   ![MobileNetV2 55%](https://img.shields.io/badge/55%25-059669?style=flat-square) |
+| YOLOv8             |        ![YOLOv8 50%](https://img.shields.io/badge/50%25-059669?style=flat-square) |
+| OpenCV             |        ![OpenCV 60%](https://img.shields.io/badge/60%25-059669?style=flat-square) |
+| NumPy              |         ![NumPy 65%](https://img.shields.io/badge/65%25-059669?style=flat-square) |
+| Scikit-learn       | ![Scikit--learn 55%](https://img.shields.io/badge/55%25-059669?style=flat-square) |
+
+### 🧰 Tools & Platforms
+
+| Tool         |                                                                      Current level |
+| ------------ | ---------------------------------------------------------------------------------: |
+| Git & GitHub | ![Git and GitHub 75%](https://img.shields.io/badge/75%25-64748B?style=flat-square) |
+| VS Code      |        ![VS Code 85%](https://img.shields.io/badge/85%25-64748B?style=flat-square) |
+| Vercel       |         ![Vercel 75%](https://img.shields.io/badge/75%25-64748B?style=flat-square) |
+| PySide6      |        ![PySide6 50%](https://img.shields.io/badge/50%25-64748B?style=flat-square) |
+
+<sub>Skill levels are estimates and can be adjusted as I gain more practical experience.</sub>
 
 ---
 
