@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1954" viewBox="0 0 1200 1954" role="img" aria-labelledby="title desc">
+<title id="title">Technology stack and skill levels</title>
+<desc id="desc">Full-width categorized horizontal progress bars with self-assessed percentages for each technology.</desc>
+<defs><linearGradient id="track" x1="0" x2="1"><stop offset="0" stop-color="#253047"/><stop offset="1" stop-color="#1B2638"/></linearGradient></defs>
+<rect width="100%" height="100%" rx="24" fill="#0D1117"/>
+
+<text x="64" y="67" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">💻  PROGRAMMING LANGUAGES</text>
+<text x="64" y="122" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">JavaScript</text>
+<text x="1136" y="122" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">80%</text>
+<rect x="64" y="134" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="134" width="857.6" height="17" rx="8.5" fill="#8B5CF6"/>
+<text x="64" y="194" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">Python</text>
+<text x="1136" y="194" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">80%</text>
+<rect x="64" y="206" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="206" width="857.6" height="17" rx="8.5" fill="#8B5CF6"/>
+<text x="64" y="266" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">HTML5</text>
+<text x="1136" y="266" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">95%</text>
+<rect x="64" y="278" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="278" width="1018.4" height="17" rx="8.5" fill="#8B5CF6"/>
+<text x="64" y="338" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">CSS3</text>
+<text x="1136" y="338" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">90%</text>
+<rect x="64" y="350" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="350" width="964.8" height="17" rx="8.5" fill="#8B5CF6"/>
+<text x="64" y="410" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">C++</text>
+<text x="1136" y="410" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">65%</text>
+<rect x="64" y="422" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="422" width="696.8" height="17" rx="8.5" fill="#8B5CF6"/>
+<text x="64" y="517" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">🎨  FRONTEND DEVELOPMENT</text>
+<text x="64" y="572" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">React</text>
+<text x="1136" y="572" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">80%</text>
+<rect x="64" y="584" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="584" width="857.6" height="17" rx="8.5" fill="#3B82F6"/>
+<text x="64" y="644" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">Responsive Design</text>
+<text x="1136" y="644" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">85%</text>
+<rect x="64" y="656" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="656" width="911.2" height="17" rx="8.5" fill="#3B82F6"/>
+<text x="64" y="751" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">⚙️  BACKEND DEVELOPMENT</text>
+<text x="64" y="806" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">Node.js</text>
+<text x="1136" y="806" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">70%</text>
+<rect x="64" y="818" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="818" width="750.4" height="17" rx="8.5" fill="#14B8A6"/>
+<text x="64" y="878" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">Express.js</text>
+<text x="1136" y="878" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">65%</text>
+<rect x="64" y="890" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="890" width="696.8" height="17" rx="8.5" fill="#14B8A6"/>
+<text x="64" y="950" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">REST APIs</text>
+<text x="1136" y="950" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">70%</text>
+<rect x="64" y="962" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="962" width="750.4" height="17" rx="8.5" fill="#14B8A6"/>
+<text x="64" y="1057" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">🤖  AI & COMPUTER VISION</text>
+<text x="64" y="1112" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">TensorFlow / Keras</text>
+<text x="1136" y="1112" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">65%</text>
+<rect x="64" y="1124" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="1124" width="696.8" height="17" rx="8.5" fill="#10B981"/>
+<text x="64" y="1184" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">MobileNetV2</text>
+<text x="1136" y="1184" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">60%</text>
+<rect x="64" y="1196" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="1196" width="643.2" height="17" rx="8.5" fill="#10B981"/>
+<text x="64" y="1256" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">YOLOv8</text>
+<text x="1136" y="1256" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">55%</text>
+<rect x="64" y="1268" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="1268" width="589.6" height="17" rx="8.5" fill="#10B981"/>
+<text x="64" y="1328" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">OpenCV</text>
+<text x="1136" y="1328" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">65%</text>
+<rect x="64" y="1340" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="1340" width="696.8" height="17" rx="8.5" fill="#10B981"/>
+<text x="64" y="1400" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">NumPy</text>
+<text x="1136" y="1400" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">70%</text>
+<rect x="64" y="1412" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="1412" width="750.4" height="17" rx="8.5" fill="#10B981"/>
+<text x="64" y="1472" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">Scikit-learn</text>
+<text x="1136" y="1472" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">60%</text>
+<rect x="64" y="1484" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="1484" width="643.2" height="17" rx="8.5" fill="#10B981"/>
+<text x="64" y="1579" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">🧰  TOOLS & PLATFORMS</text>
+<text x="64" y="1634" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">Git & GitHub</text>
+<text x="1136" y="1634" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">80%</text>
+<rect x="64" y="1646" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="1646" width="857.6" height="17" rx="8.5" fill="#64748B"/>
+<text x="64" y="1706" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">VS Code</text>
+<text x="1136" y="1706" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">90%</text>
+<rect x="64" y="1718" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="1718" width="964.8" height="17" rx="8.5" fill="#64748B"/>
+<text x="64" y="1778" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">Vercel</text>
+<text x="1136" y="1778" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">80%</text>
+<rect x="64" y="1790" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="1790" width="857.6" height="17" rx="8.5" fill="#64748B"/>
+<text x="64" y="1850" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">PySide6</text>
+<text x="1136" y="1850" text-anchor="end" fill="#E6EDF3" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">55%</text>
+<rect x="64" y="1862" width="1072" height="17" rx="8.5" fill="url(#track)"/>
+<rect x="64" y="1862" width="589.6" height="17" rx="8.5" fill="#64748B"/>
+</svg>
