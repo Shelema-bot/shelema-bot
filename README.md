@@ -2,6 +2,10 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,35:172554,70:4C1D95,100:7C3AED&text=SHELEMA%20AGERI&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20CS%20Student%20%7C%20AI%20Enthusiast&descSize=17&descAlignY=58" alt="Shelema Ageri" />
 
+<br/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Computer+Science+Student;AI+%26+Computer+Vision+Explorer;Building+Ideas+into+Digital+Reality;Open+Source+Contributor)](https://git.io/typing-svg)
+
 </div>
 
 <br/>
@@ -10,6 +14,8 @@
   <tr>
     <td width="28%" align="center" valign="middle">
       <img src="assets/profile.jpg" width="185" style="border-radius:12px" alt="Shelema Ageri" />
+      <br/><br/>
+      <img src="https://komarev.com/ghpvc/?username=Shelema-bot&style=flat-square&color=7C3AED&label=Profile+Views" alt="Profile views" />
     </td>
     <td width="72%" valign="middle">
 
@@ -17,12 +23,17 @@
 
 I'm a Computer Science student at **Haramaya University**, building full-stack web applications, REST APIs, and AI-powered tools. I enjoy turning ideas into working software — from clean frontends to intelligent backends.
 
-- 🎓 &nbsp;CS student at Haramaya University
-- 🌍 &nbsp;Based in Ethiopia
-- 🔭 &nbsp;Currently building [Bedo Academy](https://bedo-academy-7unk.vercel.app/) — an EdTech platform for Ethiopian students
-- 🤖 &nbsp;Exploring computer vision and deep learning
-- 💬 &nbsp;Ask me about React, Node.js, Python, or AI projects
-- 📫 &nbsp;[shelema-ageri-portfolio-versio-1.vercel.app](https://shelema-ageri-portfolio-versio-1.vercel.app/)
+| | |
+|---|---|
+| 🎓 | CS student at **Haramaya University** |
+| 🌍 | Based in **Ethiopia** |
+| 🔭 | Currently building **[Bedo Academy](https://bedo-academy-7unk.vercel.app/)** — an EdTech platform |
+| 🌱 | Currently learning **TypeScript**, **Next.js**, and **advanced ML techniques** |
+| 🤖 | Exploring **computer vision** and **deep learning** |
+| 💡 | Passionate about building **impactful software** for real-world problems |
+| 💬 | Ask me about **React, Node.js, Python, TensorFlow, or AI projects** |
+| 📫 | Reach me at **[my portfolio](https://shelema-ageri-portfolio-versio-1.vercel.app/)** |
+| ⚡ | Fun fact: **I build tools that help Ethiopian students learn better** |
 
 <br/>
 
@@ -34,13 +45,13 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
   </tr>
 </table>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shelema-bot&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
-</div>
-
 ---
 
+<div align="center">
+
 ## 🛠️ Tech Stack
+
+</div>
 
 **Languages**
 
@@ -49,18 +60,23 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Responsive Design](https://img.shields.io/badge/Responsive%20Design-0EA5E9?style=flat-square&logo=css3&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Responsive Design](https://img.shields.io/badge/Responsive%20Design-0EA5E9?style=flat-square&logo=css3&logoColor=white)
 
 **Backend**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **AI & Computer Vision**
 
@@ -69,6 +85,7 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logo=python&logoColor=black)
 
 **Tools & Platforms**
@@ -77,28 +94,49 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
+<div align="center">
+
+## 🌱 Currently Learning
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=34D399&center=true&vCenter=true&width=500&lines=TypeScript+%E2%86%92+Type-safe+JavaScript;Next.js+%E2%86%92+Full-stack+React+framework;Advanced+ML+%E2%86%92+Model+optimization+%26+deployment;Docker+%E2%86%92+Containerization+%26+DevOps;PostgreSQL+%E2%86%92+Relational+database+design)](https://git.io/typing-svg)
+
+</div>
+
+---
+
+<div align="center">
+
 ## 🚀 Featured Projects
+
+</div>
 
 ### 🎓 [Bedo Academy](https://bedo-academy-7unk.vercel.app/) &nbsp;—&nbsp; EdTech Platform
 
 > An educational platform making quality learning resources accessible to Ethiopian students at every level.
 
 - 📚 Covers Ethiopian curriculum **Grades 1–12** plus university-level CS content
-- 🎥 Recorded lessons, notes, quizzes, and assignments in one place
-- 🌍 Built with accessibility and reach for Ethiopian learners in mind
+- 🎥 Recorded lessons, notes, quizzes, and assignments all in one place
+- 🌍 Designed with reach and accessibility for Ethiopian learners in mind
+- 🚀 Deployed and live on Vercel
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-7C3AED?style=flat-square&logo=vercel&logoColor=white)](https://bedo-academy-7unk.vercel.app/)
 
 ---
 
 ### 🛒 [Tech Electronics](https://github.com/Shelema-bot/tech-electronics-ecommerce) &nbsp;—&nbsp; E-Commerce Web App
 
-> A responsive electronics shopping platform built to explore modern e-commerce workflows.
+> A fully responsive electronics shopping platform built with modern web technologies.
 
-- 🖥️ Product catalogue with clean, responsive UI
-- ⚙️ Full shopping experience: browsing, cart, and checkout flows
-- 💡 Built with React and modern web technologies
+- 🖥️ Clean product catalogue with responsive UI for all screen sizes
+- 🛒 Full shopping experience: browsing, cart, and checkout flows
+- ⚙️ RESTful API integration for product and order management
+- 💡 Built with **React**, **Node.js**, and **Express.js**
 
 [![View Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Shelema-bot/tech-electronics-ecommerce)
 
@@ -108,24 +146,30 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 
 > A desktop application for classifying Ethiopian banknote denominations using deep learning.
 
-- 🤖 Transfer learning with **MobileNetV2** and object detection with **YOLOv8**
-- 🐍 Python + TensorFlow/Keras pipeline with an **OpenCV** preprocessing layer
-- 🖼️ **PySide6** desktop GUI for real-time inference
-- 🔬 Active development — improving multi-note detection accuracy
+- 🤖 Transfer learning with **MobileNetV2** for accurate denomination classification
+- 🎯 Object detection with **YOLOv8** for multi-note detection in a single frame
+- 🐍 **Python + TensorFlow/Keras** pipeline with **OpenCV** preprocessing
+- 🖼️ **PySide6** desktop GUI for real-time camera-based inference
+- 📊 Scikit-learn metrics for model evaluation and performance tracking
+- 🔬 Actively improving multi-note detection accuracy
 
 ---
 
-### 🤖 [Shelema Smart Bot](https://github.com/Shelema-bot/shelema-smart-bot) &nbsp;—&nbsp; Chatbot
+### 🤖 [Shelema Smart Bot](https://github.com/Shelema-bot/shelema-smart-bot) &nbsp;—&nbsp; Intelligent Chatbot
 
-> An intelligent chatbot project exploring conversational AI and smart application design.
+> An intelligent chatbot exploring conversational AI, NLP, and smart application design.
+
+- 🧠 Built to understand and respond to natural language queries
+- ⚡ Designed with extensibility for domain-specific knowledge bases
+- 🔗 Explores AI integration patterns for real-world applications
 
 [![View Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Shelema-bot/shelema-smart-bot)
 
 ---
 
-## 📊 GitHub Stats
-
 <div align="center">
+
+## 📊 GitHub Stats
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&count_private=true" alt="GitHub Stats" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&langs_count=8" alt="Top Languages" />
@@ -136,15 +180,27 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 
 <br/><br/>
 
+<img src="https://github-profile-trophy.vercel.app/?username=Shelema-bot&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 🔥 Contribution Activity
+
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution Graph" />
 
 </div>
 
 ---
 
+<div align="center">
+
 ## 🌐 Let's Connect
 
-<div align="center">
+### Open to collaborations, projects, and conversations.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://shelema-ageri-portfolio-versio-1.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shelema-bot)
@@ -152,7 +208,9 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 
 <br/>
 
-_Keep Learning · Keep Building · Keep Innovating_
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=A78BFA&center=true&vCenter=true&width=440&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%9C;Keep+Learning+%C2%B7+Keep+Building+%C2%B7+Keep+Innovating;Let%27s+build+something+amazing+together!)](https://git.io/typing-svg)
+
+<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:312E81,100:050816&height=120&section=footer" alt="footer" />
 
