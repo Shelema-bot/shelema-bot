@@ -120,9 +120,13 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 
 </div>
 
-### 🎓 [Bedo Academy](https://bedo-academy-7unk.vercel.app/) &nbsp;—&nbsp; EdTech Platform
+### 🎓 Bedo Academy &nbsp;—&nbsp; EdTech Platform
 
 > An educational platform making quality learning resources accessible to Ethiopian students at every level.
+
+<a href="https://bedo-academy-7unk.vercel.app/">
+  <img src="https://api.microlink.io/?url=https%3A%2F%2Fbedo-academy-7unk.vercel.app%2F&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Bedo Academy screenshot" width="100%" style="border-radius:8px" />
+</a>
 
 - 📚 Covers Ethiopian curriculum **Grades 1–12** plus university-level CS content
 - 🎥 Recorded lessons, notes, quizzes, and assignments all in one place
@@ -133,9 +137,13 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 
 ---
 
-### 🛒 [Tech Electronics](https://github.com/Shelema-bot/tech-electronics-ecommerce) &nbsp;—&nbsp; E-Commerce Web App
+### 🛒 Tech Electronics &nbsp;—&nbsp; E-Commerce Web App
 
 > A fully responsive electronics shopping platform built with modern web technologies.
+
+<a href="https://github.com/Shelema-bot/tech-electronics-ecommerce">
+  <img src="https://api.microlink.io/?url=https%3A%2F%2Fgithub.com%2FShelema-bot%2Ftech-electronics-ecommerce&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Tech Electronics screenshot" width="100%" style="border-radius:8px" />
+</a>
 
 - 🖥️ Clean product catalogue with responsive UI for all screen sizes
 - 🛒 Full shopping experience: browsing, cart, and checkout flows
@@ -150,6 +158,10 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 
 > A desktop application for classifying Ethiopian banknote denominations using deep learning.
 
+<a href="https://github.com/Shelema-bot">
+  <img src="https://api.microlink.io/?url=https%3A%2F%2Fgithub.com%2FShelema-bot&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Ethiopian Birr Recognition screenshot" width="100%" style="border-radius:8px" />
+</a>
+
 - 🤖 Transfer learning with **MobileNetV2** for accurate denomination classification
 - 🎯 Object detection with **YOLOv8** for multi-note detection in a single frame
 - 🐍 **Python + TensorFlow/Keras** pipeline with **OpenCV** preprocessing
@@ -159,9 +171,13 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 
 ---
 
-### 🤖 [Shelema Smart Bot](https://github.com/Shelema-bot/shelema-smart-bot) &nbsp;—&nbsp; Intelligent Chatbot
+### 🤖 Shelema Smart Bot &nbsp;—&nbsp; Intelligent Chatbot
 
 > An intelligent chatbot exploring conversational AI, NLP, and smart application design.
+
+<a href="https://github.com/Shelema-bot/shelema-smart-bot">
+  <img src="https://api.microlink.io/?url=https%3A%2F%2Fgithub.com%2FShelema-bot%2Fshelema-smart-bot&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Shelema Smart Bot screenshot" width="100%" style="border-radius:8px" />
+</a>
 
 - 🧠 Built to understand and respond to natural language queries
 - ⚡ Designed with extensibility for domain-specific knowledge bases
