@@ -1,6 +1,12 @@
 # 👋 Hi, I'm Shelema Ageri
 
 <div align="center">
+  <img src="assets/profile.jpg" width="160" height="160" alt="Shelema Ageri Profile Photo" style="border-radius: 50%;" />
+
+  <h1>Shelema Ageri</h1>
+  <h3>Full-Stack Developer | Computer Science Student</h3>
+</div>
+<div align="center">
 
 # SHELEMA AGERI
 
