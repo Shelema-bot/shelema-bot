@@ -1,10 +1,14 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,35:172554,70:4C1D95,100:7C3AED&text=SHELEMA%20AGERI&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20CS%20Student%20%7C%20AI%20Enthusiast&descSize=17&descAlignY=58" alt="Shelema Ageri" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,35:172554,70:4C1D95,100:7C3AED&text=SHELEMA%20AGERI&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20CS%20Student%20%7C%20AI%20Enthusiast&descSize=17&descAlignY=58" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:EDE9FE,35:C4B5FD,70:A78BFA,100:7C3AED&text=SHELEMA%20AGERI&fontSize=58&fontColor=1E1B4B&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20CS%20Student%20%7C%20AI%20Enthusiast&descSize=17&descAlignY=58" />
+  <img width="100%" alt="Shelema Ageri" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,35:172554,70:4C1D95,100:7C3AED&text=SHELEMA%20AGERI&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20CS%20Student%20%7C%20AI%20Enthusiast&descSize=17&descAlignY=58" />
+</picture>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Computer+Science+Student;AI+%26+Computer+Vision+Explorer;Building+Ideas+into+Digital+Reality;Open+Source+Contributor)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Computer+Science+Student;AI+%26+Computer+Vision+Explorer;Building+Ideas+into+Digital+Reality;Open+Source+Contributor)](https://git.io/typing-svg)
 
 </div>
 
@@ -104,7 +108,7 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 
 ## 🌱 Currently Learning
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=34D399&center=true&vCenter=true&width=500&lines=TypeScript+%E2%86%92+Type-safe+JavaScript;Next.js+%E2%86%92+Full-stack+React+framework;Advanced+ML+%E2%86%92+Model+optimization+%26+deployment;Docker+%E2%86%92+Containerization+%26+DevOps;PostgreSQL+%E2%86%92+Relational+database+design)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=059669&center=true&vCenter=true&width=500&lines=TypeScript+%E2%86%92+Type-safe+JavaScript;Next.js+%E2%86%92+Full-stack+React+framework;Advanced+ML+%E2%86%92+Model+optimization+%26+deployment;Docker+%E2%86%92+Containerization+%26+DevOps;PostgreSQL+%E2%86%92+Relational+database+design)](https://git.io/typing-svg)
 
 </div>
 
@@ -171,16 +175,40 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 
 ## 📊 GitHub Stats
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&count_private=true" alt="GitHub Stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&langs_count=8" alt="Top Languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&count_private=true" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=default&hide_border=true&bg_color=F5F3FF&title_color=7C3AED&icon_color=8B5CF6&count_private=true&text_color=1E1B4B" />
+  <img width="49%" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&count_private=true" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&langs_count=8" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=default&hide_border=true&bg_color=F5F3FF&title_color=7C3AED&langs_count=8&text_color=1E1B4B" />
+  <img width="49%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&langs_count=8" />
+</picture>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Shelema-bot&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com?user=Shelema-bot&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://streak-stats.demolab.com?user=Shelema-bot&theme=default&hide_border=true&background=F5F3FF&ring=7C3AED&fire=8B5CF6&currStreakLabel=7C3AED&sideLabels=1E1B4B&dates=4C1D95" />
+  <img width="75%" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=Shelema-bot&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" />
+</picture>
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Shelema-bot&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" />
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://github-profile-trophy.vercel.app/?username=Shelema-bot&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://github-profile-trophy.vercel.app/?username=Shelema-bot&theme=flat&no-frame=true&no-bg=true&margin-w=6&column=7" />
+  <img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=Shelema-bot&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+</picture>
 
 </div>
 
@@ -190,7 +218,13 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 
 ## 🔥 Contribution Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution Graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Graph" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&bg_color=F5F3FF&color=7C3AED&line=8B5CF6&point=4C1D95&area=true&hide_border=true&custom_title=Contribution%20Graph&area_color=EDE9FE" />
+  <img width="100%" alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Graph" />
+</picture>
 
 </div>
 
@@ -208,10 +242,16 @@ I'm a Computer Science student at **Haramaya University**, building full-stack w
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=A78BFA&center=true&vCenter=true&width=440&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%9C;Keep+Learning+%C2%B7+Keep+Building+%C2%B7+Keep+Innovating;Let%27s+build+something+amazing+together!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=7C3AED&center=true&vCenter=true&width=440&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%9C;Keep+Learning+%C2%B7+Keep+Building+%C2%B7+Keep+Innovating;Let%27s+build+something+amazing+together!)](https://git.io/typing-svg)
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:312E81,100:050816&height=120&section=footer" alt="footer" />
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:312E81,100:050816&height=120&section=footer" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EDE9FE,45:C4B5FD,100:7C3AED&height=120&section=footer" />
+  <img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:312E81,100:050816&height=120&section=footer" />
+</picture>
 
 </div>
