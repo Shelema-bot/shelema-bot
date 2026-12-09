@@ -79,13 +79,39 @@ I'm a Computer Science student at **Haramaya University**. I enjoy turning ideas
 
 </div>
 
-<div align="center">
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="24%">Category</th>
+      <th align="left" width="28%">Technology</th>
+      <th align="left" width="48%">Self-assessed level</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td rowspan="5"><strong>💻 Programming Languages</strong></td><td>JavaScript</td><td><img src="https://img.shields.io/badge/80%25-7C3AED?style=flat-square" alt="80%" /></td></tr>
+    <tr><td>Python</td><td><img src="https://img.shields.io/badge/80%25-7C3AED?style=flat-square" alt="80%" /></td></tr>
+    <tr><td>HTML5</td><td><img src="https://img.shields.io/badge/95%25-7C3AED?style=flat-square" alt="95%" /></td></tr>
+    <tr><td>CSS3</td><td><img src="https://img.shields.io/badge/90%25-7C3AED?style=flat-square" alt="90%" /></td></tr>
+    <tr><td>C++</td><td><img src="https://img.shields.io/badge/65%25-7C3AED?style=flat-square" alt="65%" /></td></tr>
+    <tr><td rowspan="2"><strong>🎨 Frontend Development</strong></td><td>React</td><td><img src="https://img.shields.io/badge/80%25-2563EB?style=flat-square" alt="80%" /></td></tr>
+    <tr><td>Responsive Design</td><td><img src="https://img.shields.io/badge/85%25-2563EB?style=flat-square" alt="85%" /></td></tr>
+    <tr><td rowspan="3"><strong>⚙️ Backend Development</strong></td><td>Node.js</td><td><img src="https://img.shields.io/badge/70%25-0D9488?style=flat-square" alt="70%" /></td></tr>
+    <tr><td>Express.js</td><td><img src="https://img.shields.io/badge/65%25-0D9488?style=flat-square" alt="65%" /></td></tr>
+    <tr><td>REST APIs</td><td><img src="https://img.shields.io/badge/70%25-0D9488?style=flat-square" alt="70%" /></td></tr>
+    <tr><td rowspan="6"><strong>🤖 AI &amp; Computer Vision</strong></td><td>TensorFlow / Keras</td><td><img src="https://img.shields.io/badge/65%25-059669?style=flat-square" alt="65%" /></td></tr>
+    <tr><td>MobileNetV2</td><td><img src="https://img.shields.io/badge/60%25-059669?style=flat-square" alt="60%" /></td></tr>
+    <tr><td>YOLOv8</td><td><img src="https://img.shields.io/badge/55%25-059669?style=flat-square" alt="55%" /></td></tr>
+    <tr><td>OpenCV</td><td><img src="https://img.shields.io/badge/65%25-059669?style=flat-square" alt="65%" /></td></tr>
+    <tr><td>NumPy</td><td><img src="https://img.shields.io/badge/70%25-059669?style=flat-square" alt="70%" /></td></tr>
+    <tr><td>Scikit-learn</td><td><img src="https://img.shields.io/badge/60%25-059669?style=flat-square" alt="60%" /></td></tr>
+    <tr><td rowspan="4"><strong>🧰 Tools &amp; Platforms</strong></td><td>Git &amp; GitHub</td><td><img src="https://img.shields.io/badge/80%25-64748B?style=flat-square" alt="80%" /></td></tr>
+    <tr><td>VS Code</td><td><img src="https://img.shields.io/badge/90%25-64748B?style=flat-square" alt="90%" /></td></tr>
+    <tr><td>Vercel</td><td><img src="https://img.shields.io/badge/80%25-64748B?style=flat-square" alt="80%" /></td></tr>
+    <tr><td>PySide6</td><td><img src="https://img.shields.io/badge/55%25-64748B?style=flat-square" alt="55%" /></td></tr>
+  </tbody>
+</table>
 
-<img width="100%" src="./assets/skills.svg" alt="Full-width categorized technology skill bars showing self-assessed percentages" />
-
-<sub>Skill levels are self-assessed estimates and can be adjusted as I gain more practical experience.</sub>
-
-</div>
+<sub>Skill levels are estimates and can be adjusted as I gain more practical experience.</sub>
 
 ---
 
