@@ -79,50 +79,37 @@ I'm a Computer Science student at **Haramaya University**. I enjoy turning ideas
 
 </div>
 
-### 💻 Programming Languages
-
-| Technology |                                                                  Current level |
-| ---------- | -----------------------------------------------------------------------------: |
-| JavaScript | ![JavaScript 80%](https://img.shields.io/badge/80%25-7C3AED?style=flat-square) |
-| Python     |     ![Python 80%](https://img.shields.io/badge/80%25-7C3AED?style=flat-square) |
-| HTML5      |      ![HTML5 95%](https://img.shields.io/badge/95%25-7C3AED?style=flat-square) |
-| CSS3       |       ![CSS3 90%](https://img.shields.io/badge/90%25-7C3AED?style=flat-square) |
-| C++        |        ![C++ 65%](https://img.shields.io/badge/65%25-7C3AED?style=flat-square) |
-
-### 🎨 Frontend Development
-
-| Technology        |                                                                         Current level |
-| ----------------- | ------------------------------------------------------------------------------------: |
-| React             |             ![React 80%](https://img.shields.io/badge/80%25-2563EB?style=flat-square) |
-| Responsive Design | ![Responsive Design 85%](https://img.shields.io/badge/85%25-2563EB?style=flat-square) |
-
-### ⚙️ Backend Development
-
-| Technology |                                                                  Current level |
-| ---------- | -----------------------------------------------------------------------------: |
-| Node.js    |    ![Node.js 70%](https://img.shields.io/badge/70%25-0D9488?style=flat-square) |
-| Express.js | ![Express.js 65%](https://img.shields.io/badge/65%25-0D9488?style=flat-square) |
-| REST APIs  |  ![REST APIs 70%](https://img.shields.io/badge/70%25-0D9488?style=flat-square) |
-
-### 🤖 AI & Computer Vision
-
-| Technology         |                                                                     Current level |
-| ------------------ | --------------------------------------------------------------------------------: |
-| TensorFlow / Keras |    ![TensorFlow 65%](https://img.shields.io/badge/65%25-059669?style=flat-square) |
-| MobileNetV2        |   ![MobileNetV2 60%](https://img.shields.io/badge/60%25-059669?style=flat-square) |
-| YOLOv8             |        ![YOLOv8 55%](https://img.shields.io/badge/55%25-059669?style=flat-square) |
-| OpenCV             |        ![OpenCV 65%](https://img.shields.io/badge/65%25-059669?style=flat-square) |
-| NumPy              |         ![NumPy 70%](https://img.shields.io/badge/70%25-059669?style=flat-square) |
-| Scikit-learn       | ![Scikit--learn 60%](https://img.shields.io/badge/60%25-059669?style=flat-square) |
-
-### 🧰 Tools & Platforms
-
-| Tool         |                                                                      Current level |
-| ------------ | ---------------------------------------------------------------------------------: |
-| Git & GitHub | ![Git and GitHub 80%](https://img.shields.io/badge/80%25-64748B?style=flat-square) |
-| VS Code      |        ![VS Code 90%](https://img.shields.io/badge/90%25-64748B?style=flat-square) |
-| Vercel       |         ![Vercel 80%](https://img.shields.io/badge/80%25-64748B?style=flat-square) |
-| PySide6      |        ![PySide6 55%](https://img.shields.io/badge/55%25-64748B?style=flat-square) |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="24%">Category</th>
+      <th align="left" width="28%">Technology</th>
+      <th align="left" width="48%">Self-assessed level</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td rowspan="5"><strong>💻 Programming Languages</strong></td><td>JavaScript</td><td><img src="https://img.shields.io/badge/80%25-7C3AED?style=flat-square" alt="80%" /></td></tr>
+    <tr><td>Python</td><td><img src="https://img.shields.io/badge/80%25-7C3AED?style=flat-square" alt="80%" /></td></tr>
+    <tr><td>HTML5</td><td><img src="https://img.shields.io/badge/95%25-7C3AED?style=flat-square" alt="95%" /></td></tr>
+    <tr><td>CSS3</td><td><img src="https://img.shields.io/badge/90%25-7C3AED?style=flat-square" alt="90%" /></td></tr>
+    <tr><td>C++</td><td><img src="https://img.shields.io/badge/65%25-7C3AED?style=flat-square" alt="65%" /></td></tr>
+    <tr><td rowspan="2"><strong>🎨 Frontend Development</strong></td><td>React</td><td><img src="https://img.shields.io/badge/80%25-2563EB?style=flat-square" alt="80%" /></td></tr>
+    <tr><td>Responsive Design</td><td><img src="https://img.shields.io/badge/85%25-2563EB?style=flat-square" alt="85%" /></td></tr>
+    <tr><td rowspan="3"><strong>⚙️ Backend Development</strong></td><td>Node.js</td><td><img src="https://img.shields.io/badge/70%25-0D9488?style=flat-square" alt="70%" /></td></tr>
+    <tr><td>Express.js</td><td><img src="https://img.shields.io/badge/65%25-0D9488?style=flat-square" alt="65%" /></td></tr>
+    <tr><td>REST APIs</td><td><img src="https://img.shields.io/badge/70%25-0D9488?style=flat-square" alt="70%" /></td></tr>
+    <tr><td rowspan="6"><strong>🤖 AI &amp; Computer Vision</strong></td><td>TensorFlow / Keras</td><td><img src="https://img.shields.io/badge/65%25-059669?style=flat-square" alt="65%" /></td></tr>
+    <tr><td>MobileNetV2</td><td><img src="https://img.shields.io/badge/60%25-059669?style=flat-square" alt="60%" /></td></tr>
+    <tr><td>YOLOv8</td><td><img src="https://img.shields.io/badge/55%25-059669?style=flat-square" alt="55%" /></td></tr>
+    <tr><td>OpenCV</td><td><img src="https://img.shields.io/badge/65%25-059669?style=flat-square" alt="65%" /></td></tr>
+    <tr><td>NumPy</td><td><img src="https://img.shields.io/badge/70%25-059669?style=flat-square" alt="70%" /></td></tr>
+    <tr><td>Scikit-learn</td><td><img src="https://img.shields.io/badge/60%25-059669?style=flat-square" alt="60%" /></td></tr>
+    <tr><td rowspan="4"><strong>🧰 Tools &amp; Platforms</strong></td><td>Git &amp; GitHub</td><td><img src="https://img.shields.io/badge/80%25-64748B?style=flat-square" alt="80%" /></td></tr>
+    <tr><td>VS Code</td><td><img src="https://img.shields.io/badge/90%25-64748B?style=flat-square" alt="90%" /></td></tr>
+    <tr><td>Vercel</td><td><img src="https://img.shields.io/badge/80%25-64748B?style=flat-square" alt="80%" /></td></tr>
+    <tr><td>PySide6</td><td><img src="https://img.shields.io/badge/55%25-64748B?style=flat-square" alt="55%" /></td></tr>
+  </tbody>
+</table>
 
 <sub>Skill levels are estimates and can be adjusted as I gain more practical experience.</sub>
 
@@ -143,10 +130,6 @@ I'm a Computer Science student at **Haramaya University**. I enjoy turning ideas
 ## 🎓 Bedo Academy
 
 ### An Educational Learning Platform
-
-<a href="https://bedo-academy-7unk.vercel.app/">
-  <img src="https://img.shields.io/badge/EXPLORE_BEDO_ACADEMY-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Bedo Academy" />
-</a>
 
 </div>
 
