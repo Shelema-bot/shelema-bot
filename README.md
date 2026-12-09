@@ -1,116 +1,145 @@
-# 👋 Hi, I'm Shelema!
+\<!-- ================================================= -->
+
+\<!--                 SHELEMA PROFILE                  -->
+
+\<!-- ================================================= -->
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=SHELEMA&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=55&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=SHELEMA\&fontSize=65\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Full-Stack%20Developer%20%7C%20AI%20Enthusiast\&descAlignY=55\&descSize=18)" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07111F,40:102A43,100:00B4D8&text=SHELEMA&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=17&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:07111F,40:102A43,100:00B4D8\&text=SHELEMA\&fontSize=65\&fontColor=FFFFFF\&fontAlignY=38\&animation=fadeIn\&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST\&descSize=17\&descAlignY=58)" width="100%" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Building+Modern+Web+Applications;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Full-Stack+Developer;Building+Modern+Web+Applications;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Reality)" alt="Typing SVG" />
+\</div>
+
+\<!-- INTRODUCTION -->
+
+\<table border="0"> \<tr> \<td width="65%" valign="middle">
+
+# Hello, I'm Shelema 👋
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00B4D8&vCenter=true&width=500&lines=Full-Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Modern+Web+Applications;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=19\&duration=3000\&pause=1000\&color=00B4D8\&vCenter=true\&width=500\&lines=Full-Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Modern+Web+Applications;Turning+Ideas+Into+Reality)" />
+
+I'm a developer passionate about technology, software engineering, and creating solutions that make a difference.
+
+- 💻 Full-Stack Web Development
+- 🤖 Artificial Intelligence & Computer Vision
+- 🌱 Always learning and improving
+- 🚀 Building practical software projects
+- 🎯 Focused on innovation and problem-solving
+
+\</td> \<td width="35%" align="center" valign="middle">
+
+\<img src="./assets/profile.webp" width="230" alt="Shelema profile photo" />
 
 \<br/>
 
-\
+**Developer | Creator | Innovator**
 
-
-\</div>
-
----
-
-## 🚀 About Me
-
-I'm a developer passionate about building useful, modern, and intelligent applications.
-
-- 💻 Interested in Full-Stack Web Development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🌱 Continuously learning new technologies.
-- 🔭 Working on real-world software projects.
-- 🎯 Focused on writing clean code and solving problems.
+\</td> \</tr> \</table>
 
 ---
 
-## 🛠️ Tech Stack
+## 🧑‍💻 TECHNOLOGY STACK
 
 \<div align="center">
 
-### Programming Languages
+### Languages
 
-\<img src="[https://skillicons.dev/icons?i=js,ts,python,cpp,html,css](https://skillicons.dev/icons?i=js,ts,python,cpp,html,css)" />
+\<img src="[https://skillicons.dev/icons?i=python,js,ts,cpp,html,css&theme=dark](https://skillicons.dev/icons?i=python,js,ts,cpp,html,css\&theme=dark)" />
 
-### Frameworks & Libraries
+### Development
 
-\<img src="[https://skillicons.dev/icons?i=react,nodejs,express,nextjs,tailwind,tensorflow](https://skillicons.dev/icons?i=react,nodejs,express,nextjs,tailwind,tensorflow)" />
+\<img src="[https://skillicons.dev/icons?i=react,nodejs,express,nextjs,tailwind&theme=dark](https://skillicons.dev/icons?i=react,nodejs,express,nextjs,tailwind\&theme=dark)" />
 
-### Tools & Technologies
+### AI & Data Science
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,mongodb,mysql,firebase,vercel](https://skillicons.dev/icons?i=git,github,vscode,mongodb,mysql,firebase,vercel)" />
+\<img src="[https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark](https://skillicons.dev/icons?i=tensorflow,opencv\&theme=dark)" />
+
+### Tools
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,mongodb,mysql,firebase,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,mongodb,mysql,firebase,vercel\&theme=dark)" />
 
 \</div>
 
 ---
 
-## 💼 Featured Projects
+## 🚀 FEATURED PROJECTS
+
+\<table> \<tr> \<td width="50%" valign="top">
 
 ### 🛒 Tech Electronics E-commerce
 
-An e-commerce project focused on electronics shopping.
+An electronics e-commerce project focused on online shopping.
 
 **Technology:** JavaScript
 
-[View Repository →](https://github.com/Shelema-bot/tech-electronics-ecommerce)
+[View Project →](https://github.com/Shelema-bot/tech-electronics-ecommerce)
+
+\</td> \<td width="50%" valign="top">
 
 ### 🌐 Personal Portfolio
 
-My personal developer portfolio showcasing my work and skills.
+A personal website showcasing my development work and skills.
 
 **Technology:** JavaScript
 
-[View Repository →](https://github.com/Shelema-bot/portfolio)
+[View Project →](https://github.com/Shelema-bot/portfolio)
 
-### 🤖 AI & Machine Learning
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-Exploring intelligent applications, computer vision, and Ethiopian Birr recognition.
+### 🤖 Ethiopian Birr Recognition
+
+An AI-powered computer vision project for recognizing Ethiopian banknote denominations.
+
+**Technology:** Python, TensorFlow, YOLO, OpenCV
+
+\</td> \<td width="50%" valign="top">
+
+### 💡 Smart Bot
+
+A software project exploring intelligent applications and automation.
+
+**Repository:** Private
+
+\</td> \</tr> \</table>
 
 ---
 
-## 📊 GitHub Dashboard
+## 📊 GITHUB ANALYTICS
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Shelema-bot\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Shelema-bot\&show_icons=true\&hide_border=true\&theme=tokyonight\&rank_icon=github)" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&hide_border=true&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot\&layout=compact\&hide_border=true\&theme=tokyonight)" />
 
 \<br/>\<br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Shelema-bot&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Shelema-bot\&theme=tokyonight\&hide_border=true)" />
+\<img width="75%" src="[https://streak-stats.demolab.com?user=Shelema-bot&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=Shelema-bot\&theme=tokyonight\&hide_border=true\&background=0D1117)" />
 
 \</div>
 
 ---
 
-## 📈 Contribution Activity
+## 📈 CONTRIBUTION GRAPH
 
 \<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot\&theme=tokyo-night\&hide_border=true)" width="100%" />
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&bg_color=0d1117&color=00b4d8&line=00b4d8&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot\&bg_color=0d1117\&color=00b4d8\&line=00b4d8\&point=ffffff\&area=true\&hide_border=true)" width="100%" />
 
 \</div>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 LET'S CONNECT
 
 \<div align="center">
 
-\<a href="[https://github.com/Shelema-bot](https://github.com/Shelema-bot)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+\<a href="[https://github.com/Shelema-bot](https://github.com/Shelema-bot)"> \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" /> \</a>
 
-\</div>
+\<br/>\<br/>
 
----
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00B4D8,50:102A43,100:07111F&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:00B4D8,50:102A43,100:07111F\&section=footer)" width="100%" />
 
-\<div align="center">
-
-### 💡 "Code. Create. Innovate. Repeat."
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2C5364,50:203A43,100:0F2027\&height=120\&section=footer)" width="100%" />
+**"Building today. Innovating tomorrow."**
 
 \</div>
