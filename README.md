@@ -83,46 +83,46 @@ I'm a Computer Science student at **Haramaya University**. I enjoy turning ideas
 
 | Technology |                                                                  Current level |
 | ---------- | -----------------------------------------------------------------------------: |
-| JavaScript | ![JavaScript 75%](https://img.shields.io/badge/75%25-7C3AED?style=flat-square) |
-| Python     |     ![Python 75%](https://img.shields.io/badge/75%25-7C3AED?style=flat-square) |
-| HTML5      |      ![HTML5 90%](https://img.shields.io/badge/90%25-7C3AED?style=flat-square) |
-| CSS3       |       ![CSS3 85%](https://img.shields.io/badge/85%25-7C3AED?style=flat-square) |
-| C++        |        ![C++ 55%](https://img.shields.io/badge/55%25-7C3AED?style=flat-square) |
+| JavaScript | ![JavaScript 80%](https://img.shields.io/badge/80%25-7C3AED?style=flat-square) |
+| Python     |     ![Python 80%](https://img.shields.io/badge/80%25-7C3AED?style=flat-square) |
+| HTML5      |      ![HTML5 95%](https://img.shields.io/badge/95%25-7C3AED?style=flat-square) |
+| CSS3       |       ![CSS3 90%](https://img.shields.io/badge/90%25-7C3AED?style=flat-square) |
+| C++        |        ![C++ 65%](https://img.shields.io/badge/65%25-7C3AED?style=flat-square) |
 
 ### 🎨 Frontend Development
 
 | Technology        |                                                                         Current level |
 | ----------------- | ------------------------------------------------------------------------------------: |
-| React             |             ![React 75%](https://img.shields.io/badge/75%25-2563EB?style=flat-square) |
-| Responsive Design | ![Responsive Design 80%](https://img.shields.io/badge/80%25-2563EB?style=flat-square) |
+| React             |             ![React 80%](https://img.shields.io/badge/80%25-2563EB?style=flat-square) |
+| Responsive Design | ![Responsive Design 85%](https://img.shields.io/badge/85%25-2563EB?style=flat-square) |
 
 ### ⚙️ Backend Development
 
 | Technology |                                                                  Current level |
 | ---------- | -----------------------------------------------------------------------------: |
-| Node.js    |    ![Node.js 65%](https://img.shields.io/badge/65%25-0D9488?style=flat-square) |
-| Express.js | ![Express.js 60%](https://img.shields.io/badge/60%25-0D9488?style=flat-square) |
-| REST APIs  |  ![REST APIs 65%](https://img.shields.io/badge/65%25-0D9488?style=flat-square) |
+| Node.js    |    ![Node.js 70%](https://img.shields.io/badge/70%25-0D9488?style=flat-square) |
+| Express.js | ![Express.js 65%](https://img.shields.io/badge/65%25-0D9488?style=flat-square) |
+| REST APIs  |  ![REST APIs 70%](https://img.shields.io/badge/70%25-0D9488?style=flat-square) |
 
 ### 🤖 AI & Computer Vision
 
 | Technology         |                                                                     Current level |
 | ------------------ | --------------------------------------------------------------------------------: |
-| TensorFlow / Keras |    ![TensorFlow 60%](https://img.shields.io/badge/60%25-059669?style=flat-square) |
-| MobileNetV2        |   ![MobileNetV2 55%](https://img.shields.io/badge/55%25-059669?style=flat-square) |
-| YOLOv8             |        ![YOLOv8 50%](https://img.shields.io/badge/50%25-059669?style=flat-square) |
-| OpenCV             |        ![OpenCV 60%](https://img.shields.io/badge/60%25-059669?style=flat-square) |
-| NumPy              |         ![NumPy 65%](https://img.shields.io/badge/65%25-059669?style=flat-square) |
-| Scikit-learn       | ![Scikit--learn 55%](https://img.shields.io/badge/55%25-059669?style=flat-square) |
+| TensorFlow / Keras |    ![TensorFlow 65%](https://img.shields.io/badge/65%25-059669?style=flat-square) |
+| MobileNetV2        |   ![MobileNetV2 60%](https://img.shields.io/badge/60%25-059669?style=flat-square) |
+| YOLOv8             |        ![YOLOv8 55%](https://img.shields.io/badge/55%25-059669?style=flat-square) |
+| OpenCV             |        ![OpenCV 65%](https://img.shields.io/badge/65%25-059669?style=flat-square) |
+| NumPy              |         ![NumPy 70%](https://img.shields.io/badge/70%25-059669?style=flat-square) |
+| Scikit-learn       | ![Scikit--learn 60%](https://img.shields.io/badge/60%25-059669?style=flat-square) |
 
 ### 🧰 Tools & Platforms
 
 | Tool         |                                                                      Current level |
 | ------------ | ---------------------------------------------------------------------------------: |
-| Git & GitHub | ![Git and GitHub 75%](https://img.shields.io/badge/75%25-64748B?style=flat-square) |
-| VS Code      |        ![VS Code 85%](https://img.shields.io/badge/85%25-64748B?style=flat-square) |
-| Vercel       |         ![Vercel 75%](https://img.shields.io/badge/75%25-64748B?style=flat-square) |
-| PySide6      |        ![PySide6 50%](https://img.shields.io/badge/50%25-64748B?style=flat-square) |
+| Git & GitHub | ![Git and GitHub 80%](https://img.shields.io/badge/80%25-64748B?style=flat-square) |
+| VS Code      |        ![VS Code 90%](https://img.shields.io/badge/90%25-64748B?style=flat-square) |
+| Vercel       |         ![Vercel 80%](https://img.shields.io/badge/80%25-64748B?style=flat-square) |
+| PySide6      |        ![PySide6 55%](https://img.shields.io/badge/55%25-64748B?style=flat-square) |
 
 <sub>Skill levels are estimates and can be adjusted as I gain more practical experience.</sub>
 
@@ -136,48 +136,34 @@ I'm a Computer Science student at **Haramaya University**. I enjoy turning ideas
 
 </div>
 
-<table>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://img.shields.io/badge/⭐%20FLAGSHIP%20PROJECT-7C3AED?style=for-the-badge" alt="Flagship project" />
-      <h2>🎓 Bedo Academy</h2>
-      <h3>An Educational Learning Platform</h3>
-      <a href="https://bedo-academy-7unk.vercel.app/">
-        <img width="100%" src="https://image.thum.io/get/width/1200/crop/700/https://bedo-academy-7unk.vercel.app/" alt="Bedo Academy website preview" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      **Bedo Academy** is an educational platform designed to make learning resources more accessible to Ethiopian students.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      **📚 Learning Resources**
-      - Ethiopian curriculum resources for Grades 1–12
-      - University Computer Science learning resources
-      - Recorded lessons and study materials
-      - Notes, quizzes, and assignments
-    </td>
-    <td width="50%" valign="top">
-      **💡 Project Focus**
-      - Accessible digital learning
-      - Educational content organization
-      - Interactive learning experiences
-      - Online education
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://bedo-academy-7unk.vercel.app/">
-        <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="View Bedo Academy" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-<br/>
+<img src="https://img.shields.io/badge/⭐%20FLAGSHIP%20PROJECT-7C3AED?style=for-the-badge" alt="Flagship project" />
+
+## 🎓 Bedo Academy
+
+### An Educational Learning Platform
+
+<a href="https://bedo-academy-7unk.vercel.app/">
+  <img src="https://img.shields.io/badge/EXPLORE_BEDO_ACADEMY-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Bedo Academy" />
+</a>
+
+</div>
+
+**Bedo Academy** is an educational platform designed to make learning resources more accessible to Ethiopian students.
+
+| 📚 Learning Resources                          | 💡 Project Focus                 |
+| ---------------------------------------------- | -------------------------------- |
+| Ethiopian curriculum resources for Grades 1–12 | Accessible digital learning      |
+| University Computer Science learning resources | Educational content organization |
+| Recorded lessons and study materials           | Interactive learning experiences |
+| Notes, quizzes, and assignments                | Online education                 |
+
+<div align="center">
+
+<a href="https://bedo-academy-7unk.vercel.app/">Visit the live platform →</a>
+
+</div>
 
 <table>
   <tr>
