@@ -284,7 +284,11 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 ### 🗂️ Latest Repositories
 
 <!-- REPOS:START -->
-*⏳ Repository list is being populated — check back shortly, or [view all repositories directly on GitHub](https://github.com/Shelema-bot?tab=repositories).*
+| Repository | Description | Stars | Last Updated |
+|---|---|---|---|
+| [shelema-bot](https://github.com/Shelema-bot/shelema-bot) | — | ⭐ 0 | 2026-12-09 |
+| [portfolio](https://github.com/Shelema-bot/portfolio) | my portfolio | ⭐ 1 | 2026-12-09 |
+| [tech-electronics-ecommerce](https://github.com/Shelema-bot/tech-electronics-ecommerce) | interprnourship project | ⭐ 1 | 2026-12-09 |
 <!-- REPOS:END -->
 
 ---
@@ -373,6 +377,7 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 <br/>
 
 <!-- LAST_UPDATED:START -->
+*Last updated: Sat, 12 Dec 2026 14:13:55 GMT*
 <!-- LAST_UPDATED:END -->
 
 <br/>
