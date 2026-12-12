@@ -3,31 +3,73 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,35:172554,70:4C1D95,100:7C3AED&text=SHELEMA%20AGERI&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20CS%20Student%20%7C%20AI%20Enthusiast&descSize=17&descAlignY=58" />
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:EDE9FE,35:C4B5FD,70:A78BFA,100:7C3AED&text=SHELEMA%20AGERI&fontSize=58&fontColor=1E1B4B&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20CS%20Student%20%7C%20AI%20Enthusiast&descSize=17&descAlignY=58" />
-  <img width="100%" alt="Shelema Ageri" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,35:172554,70:4C1D95,100:7C3AED&text=SHELEMA%20AGERI&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20CS%20Student%20%7C%20AI%20Enthusiast&descSize=17&descAlignY=58" />
+  <img width="100%" alt="Shelema Ageri — Full-Stack Developer, CS Student, AI Enthusiast" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,35:172554,70:4C1D95,100:7C3AED&text=SHELEMA%20AGERI&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20CS%20Student%20%7C%20AI%20Enthusiast&descSize=17&descAlignY=58" />
 </picture>
 
 <br/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Computer+Science+Student;AI+%26+Computer+Vision+Explorer;Building+Ideas+into+Digital+Reality;Open+Source+Contributor)](https://git.io/typing-svg)
 
+<br/>
+
+<!-- NAVBAR -->
+<a href="#about"><img src="https://img.shields.io/badge/About-7C3AED?style=for-the-badge" alt="About" /></a>
+&nbsp;
+<a href="#skills"><img src="https://img.shields.io/badge/Skills-4C1D95?style=for-the-badge" alt="Skills" /></a>
+&nbsp;
+<a href="#projects"><img src="https://img.shields.io/badge/Projects-6D28D9?style=for-the-badge" alt="Projects" /></a>
+&nbsp;
+<a href="#stats"><img src="https://img.shields.io/badge/Stats-7C3AED?style=for-the-badge" alt="Stats" /></a>
+&nbsp;
+<a href="#contact"><img src="https://img.shields.io/badge/Contact-4C1D95?style=for-the-badge" alt="Contact" /></a>
+&nbsp;
+<a href="https://shelema-ageri-portfolio-versio-1.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-C4B5FD?style=for-the-badge&logoColor=1E1B4B" alt="Portfolio website" /></a>
+
+<br/><br/>
+
+<!-- SEARCH SECTION -->
+### 🔍 Search My Work
+
+> Click a chip to filter my repositories by topic
+
+<a href="https://github.com/search?q=user%3AShelema-bot+react&type=repositories"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="Search React repos" /></a>
+&nbsp;
+<a href="https://github.com/search?q=user%3AShelema-bot+nodejs&type=repositories"><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Search Node.js repos" /></a>
+&nbsp;
+<a href="https://github.com/search?q=user%3AShelema-bot+python&type=repositories"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Search Python repos" /></a>
+&nbsp;
+<a href="https://github.com/search?q=user%3AShelema-bot+tensorflow&type=repositories"><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="Search TensorFlow repos" /></a>
+&nbsp;
+<a href="https://github.com/search?q=user%3AShelema-bot+computer-vision&type=repositories"><img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="Search Computer Vision repos" /></a>
+&nbsp;
+<a href="https://github.com/search?q=user%3AShelema-bot+ecommerce&type=repositories"><img src="https://img.shields.io/badge/E--Commerce-2563EB?style=flat-square&logo=shopify&logoColor=white" alt="Search E-Commerce repos" /></a>
+&nbsp;
+<a href="https://github.com/search?q=user%3AShelema-bot+ai&type=repositories"><img src="https://img.shields.io/badge/AI-FF6F00?style=flat-square&logo=openai&logoColor=white" alt="Search AI repos" /></a>
+
+<br/>
+
+[![Full search on my portfolio](https://img.shields.io/badge/🌐_Full_Search_on_Portfolio-7C3AED?style=for-the-badge)](https://shelema-ageri-portfolio-versio-1.vercel.app/?q=)
+
 </div>
 
 <br/>
+
+<a id="about"></a>
 
 <table>
   <tr>
     <td width="30%" align="center" valign="top">
       <br/>
-      <img src="assets/profile.jpg" width="190" style="border-radius:16px" alt="Shelema Ageri" />
+      <img src="assets/profile.jpg" width="190" style="border-radius:16px" alt="Shelema Ageri profile photo" />
       <br/><br/>
       <strong>Shelema Ageri</strong><br/>
       <sub>Full-Stack Developer · AI Enthusiast</sub>
       <br/><br/>
-      <img src="https://komarev.com/ghpvc/?username=Shelema-bot&style=flat-square&color=7C3AED&label=Profile+Views" alt="Profile views" />
+      <img src="https://komarev.com/ghpvc/?username=Shelema-bot&style=flat-square&color=7C3AED&label=Profile+Views" alt="Profile view counter" />
       <br/><br/>
-      <a href="https://shelema-ageri-portfolio-versio-1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=vercel&logoColor=white" /></a>
-      <a href="https://github.com/Shelema-bot"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
-      <a href="https://bedo-academy-7unk.vercel.app/"><img src="https://img.shields.io/badge/Bedo_Academy-2563EB?style=flat-square&logo=vercel&logoColor=white" /></a>
+      <a href="https://shelema-ageri-portfolio-versio-1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+      <a href="https://github.com/Shelema-bot"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
+      <a href="https://bedo-academy-7unk.vercel.app/"><img src="https://img.shields.io/badge/Bedo_Academy-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Bedo Academy" /></a>
     </td>
     <td width="70%" valign="top">
 <br/>
@@ -66,6 +108,10 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 </table>
 
 ---
+
+<div align="right"><a href="#">⬆ Back to top</a></div>
+
+<a id="skills"></a>
 
 <div align="center">
 
@@ -130,78 +176,122 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 
 ---
 
+<div align="right"><a href="#">⬆ Back to top</a></div>
+
+<a id="projects"></a>
+
 <div align="center">
 
 ## 🚀 Featured Projects
 
 </div>
 
-### 🎓 Bedo Academy &nbsp;—&nbsp; EdTech Platform
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-> An educational platform making quality learning resources accessible to Ethiopian students at every level.
+### 🎓 Bedo Academy
+
+> EdTech platform making quality learning accessible to Ethiopian students at every level.
 
 <a href="https://bedo-academy-7unk.vercel.app/">
-  <img src="https://api.microlink.io/?url=https%3A%2F%2Fbedo-academy-7unk.vercel.app%2F&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Bedo Academy screenshot" width="100%" style="border-radius:8px" />
+  <img src="https://api.microlink.io/?url=https%3A%2F%2Fbedo-academy-7unk.vercel.app%2F&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Bedo Academy — EdTech platform screenshot" width="100%" style="border-radius:8px" />
 </a>
 
-- 📚 Covers Ethiopian curriculum **Grades 1–12** plus university-level CS content
-- 🎥 Recorded lessons, notes, quizzes, and assignments all in one place
-- 🌍 Designed with reach and accessibility for Ethiopian learners in mind
-- 🚀 Deployed and live on Vercel
+<br/>
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+<br/>
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-7C3AED?style=flat-square&logo=vercel&logoColor=white)](https://bedo-academy-7unk.vercel.app/)
 
----
+    </td>
+    <td width="50%" valign="top">
 
-### 🛒 Tech Electronics &nbsp;—&nbsp; E-Commerce Web App
+### 🛒 Tech Electronics
 
-> A fully responsive electronics shopping platform built with modern web technologies.
+> Fully responsive electronics e-commerce web app with cart and checkout flows.
 
 <a href="https://github.com/Shelema-bot/tech-electronics-ecommerce">
-  <img src="https://api.microlink.io/?url=https%3A%2F%2Fgithub.com%2FShelema-bot%2Ftech-electronics-ecommerce&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Tech Electronics screenshot" width="100%" style="border-radius:8px" />
+  <img src="https://api.microlink.io/?url=https%3A%2F%2Fgithub.com%2FShelema-bot%2Ftech-electronics-ecommerce&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Tech Electronics — e-commerce web app screenshot" width="100%" style="border-radius:8px" />
 </a>
 
-- 🖥️ Clean product catalogue with responsive UI for all screen sizes
-- 🛒 Full shopping experience: browsing, cart, and checkout flows
-- ⚙️ RESTful API integration for product and order management
-- 💡 Built with **React**, **Node.js**, and **Express.js**
+<br/>
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+<br/>
 
 [![View Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Shelema-bot/tech-electronics-ecommerce)
 
----
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
-### 💵 Ethiopian Birr Recognition &nbsp;—&nbsp; Computer Vision
+### 💵 Ethiopian Birr Recognition
 
-> A desktop application for classifying Ethiopian banknote denominations using deep learning.
+> Computer vision banknote classifier using transfer learning and object detection.
 
-<a href="https://github.com/Shelema-bot">
-  <img src="https://api.microlink.io/?url=https%3A%2F%2Fgithub.com%2FShelema-bot&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Ethiopian Birr Recognition screenshot" width="100%" style="border-radius:8px" />
+<a href="https://github.com/Shelema-bot/ethiopian-birr-recognition">
+  <img src="https://api.microlink.io/?url=https%3A%2F%2Fgithub.com%2FShelema-bot%2Fethiopian-birr-recognition&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Ethiopian Birr Recognition — computer vision project screenshot" width="100%" style="border-radius:8px" />
 </a>
 
-- 🤖 Transfer learning with **MobileNetV2** for accurate denomination classification
-- 🎯 Object detection with **YOLOv8** for multi-note detection in a single frame
-- 🐍 **Python + TensorFlow/Keras** pipeline with **OpenCV** preprocessing
-- 🖼️ **PySide6** desktop GUI for real-time camera-based inference
-- 📊 Scikit-learn metrics for model evaluation and performance tracking
-- 🔬 Actively improving multi-note detection accuracy
+<br/>
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![MobileNetV2](https://img.shields.io/badge/MobileNetV2-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logo=python&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-### 🤖 Shelema Smart Bot &nbsp;—&nbsp; Intelligent Chatbot
+<br/>
 
-> An intelligent chatbot exploring conversational AI, NLP, and smart application design.
+[![View Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Shelema-bot/ethiopian-birr-recognition)
+
+    </td>
+    <td width="50%" valign="top">
+
+### 🤖 Shelema Smart Bot
+
+> Intelligent chatbot exploring conversational AI, NLP, and smart application design.
 
 <a href="https://github.com/Shelema-bot/shelema-smart-bot">
-  <img src="https://api.microlink.io/?url=https%3A%2F%2Fgithub.com%2FShelema-bot%2Fshelema-smart-bot&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Shelema Smart Bot screenshot" width="100%" style="border-radius:8px" />
+  <img src="https://api.microlink.io/?url=https%3A%2F%2Fgithub.com%2FShelema-bot%2Fshelema-smart-bot&screenshot=true&meta=false&embed=screenshot.url&type=jpeg&viewport.width=1280&viewport.height=720" alt="Shelema Smart Bot — intelligent chatbot screenshot" width="100%" style="border-radius:8px" />
 </a>
 
-- 🧠 Built to understand and respond to natural language queries
-- ⚡ Designed with extensibility for domain-specific knowledge bases
-- 🔗 Explores AI integration patterns for real-world applications
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-7C3AED?style=flat-square&logo=openai&logoColor=white)
+![AI](https://img.shields.io/badge/AI-FF6F00?style=flat-square&logo=openai&logoColor=white)
+
+<br/>
 
 [![View Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Shelema-bot/shelema-smart-bot)
 
+    </td>
+  </tr>
+</table>
+
+### 🗂️ Latest Repositories
+
+<!-- REPOS:START -->
+*⏳ Repository list is being populated — check back shortly, or [view all repositories directly on GitHub](https://github.com/Shelema-bot?tab=repositories).*
+<!-- REPOS:END -->
+
 ---
+
+<div align="right"><a href="#">⬆ Back to top</a></div>
+
+<a id="stats"></a>
 
 <div align="center">
 
@@ -212,14 +302,14 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
     srcset="https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&count_private=true" />
   <source media="(prefers-color-scheme: light)"
     srcset="https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=default&hide_border=true&bg_color=F5F3FF&title_color=7C3AED&icon_color=8B5CF6&count_private=true&text_color=1E1B4B" />
-  <img width="49%" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&count_private=true" />
+  <img width="49%" alt="GitHub Stats for Shelema-bot" src="https://github-readme-stats.vercel.app/api?username=Shelema-bot&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&count_private=true" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)"
     srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&langs_count=8" />
   <source media="(prefers-color-scheme: light)"
     srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=default&hide_border=true&bg_color=F5F3FF&title_color=7C3AED&langs_count=8&text_color=1E1B4B" />
-  <img width="49%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&langs_count=8" />
+  <img width="49%" alt="Top Languages for Shelema-bot" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelema-bot&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&langs_count=8" />
 </picture>
 
 <br/><br/>
@@ -229,7 +319,7 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
     srcset="https://streak-stats.demolab.com?user=Shelema-bot&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" />
   <source media="(prefers-color-scheme: light)"
     srcset="https://streak-stats.demolab.com?user=Shelema-bot&theme=default&hide_border=true&background=F5F3FF&ring=7C3AED&fire=8B5CF6&currStreakLabel=7C3AED&sideLabels=1E1B4B&dates=4C1D95" />
-  <img width="75%" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=Shelema-bot&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" />
+  <img width="75%" alt="GitHub contribution streak for Shelema-bot" src="https://streak-stats.demolab.com?user=Shelema-bot&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" />
 </picture>
 
 <br/><br/>
@@ -239,7 +329,7 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
     srcset="https://github-profile-trophy.vercel.app/?username=Shelema-bot&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
   <source media="(prefers-color-scheme: light)"
     srcset="https://github-profile-trophy.vercel.app/?username=Shelema-bot&theme=flat&no-frame=true&no-bg=true&margin-w=6&column=7" />
-  <img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=Shelema-bot&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+  <img alt="GitHub trophies for Shelema-bot" src="https://github-profile-trophy.vercel.app/?username=Shelema-bot&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
 </picture>
 
 </div>
@@ -255,12 +345,16 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
     srcset="https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Graph" />
   <source media="(prefers-color-scheme: light)"
     srcset="https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&bg_color=F5F3FF&color=7C3AED&line=8B5CF6&point=4C1D95&area=true&hide_border=true&custom_title=Contribution%20Graph&area_color=EDE9FE" />
-  <img width="100%" alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Graph" />
+  <img width="100%" alt="Contribution graph for Shelema-bot" src="https://github-readme-activity-graph.vercel.app/graph?username=Shelema-bot&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Graph" />
 </picture>
 
 </div>
 
 ---
+
+<div align="right"><a href="#">⬆ Back to top</a></div>
+
+<a id="contact"></a>
 
 <div align="center">
 
@@ -278,12 +372,21 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 
 <br/>
 
+<!-- LAST_UPDATED:START -->
+<!-- LAST_UPDATED:END -->
+
+<br/>
+
+<div align="right"><a href="#">⬆ Back to top</a></div>
+
+<br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)"
     srcset="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:312E81,100:050816&height=120&section=footer" />
   <source media="(prefers-color-scheme: light)"
     srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EDE9FE,45:C4B5FD,100:7C3AED&height=120&section=footer" />
-  <img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:312E81,100:050816&height=120&section=footer" />
+  <img width="100%" alt="Footer wave decoration" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:312E81,100:050816&height=120&section=footer" />
 </picture>
 
 </div>

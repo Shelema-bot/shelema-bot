@@ -23,7 +23,7 @@ File: `.github/workflows/update-repos.yml`
 ### How to enable the Action
 1. Push these files to the `Shelema-bot/Shelema-bot` repo (the profile README repo)
 2. Go to repo Settings → Actions → General → set "Workflow permissions" to **Read and write permissions**
-3. The action will run automatically daily, or you can trigger it manually from the Actions tab
+3. The action runs automatically on every push to `main` and daily at midnight UTC. The `<!-- REPOS:START -->` block is seeded with a placeholder message so the section is never blank; the action replaces it with real data on first run.
 
 ---
 
@@ -45,14 +45,14 @@ File: `.github/workflows/update-repos.yml`
 | `src/Components/Footer/Footer.jsx` | Updated portfolio URL from `shelema-bot.github.io` to `shelema-ageri-portfolio-versio-1.vercel.app`; added Bedo Academy link; added "Built with React 19 · Vite · Framer Motion · Vercel" line. |
 | `src/Components/Footer/Footer.css` | Added `.footer-built-with` styles; fixed mobile footer-bottom flex layout. |
 | `src/index.css` | Added `.skip-to-content` utility (screen-reader / keyboard shortcut skip nav). |
-| `index.html` | Full SEO upgrade: canonical, og:url, og:image, og:locale, og:site_name, twitter:card, twitter:site, twitter:image; updated title and description. |
+| `index.html` | Full SEO upgrade: canonical, og:url, og:image, og:locale, og:site_name, twitter:card, twitter:image; updated title and description. `twitter:site` tag intentionally omitted — no verified @ShelemaAgeri Twitter/X account exists. |
 | `public/robots.txt` | Created — allows all bots, references sitemap. |
 | `public/sitemap.xml` | Created — single URL entry for the Vercel live domain. |
 
 ### SearchModal features
 - Opens with **Ctrl+K** or **/** keyboard shortcut (skips "/" when focus is inside an input)
 - Closes on **Esc** or backdrop click
-- **Fuzzy search** (token + substring matching) over all projects, page sections, and skill entries
+- **Token + substring search** over all projects, page sections, and skill entries — every word in the query must appear in the item's title, description, or tags. This covers common partial-word and multi-token queries. It does not handle character transpositions (e.g. `recat` will not match `react`). Fuse.js was not installed; the custom matcher is sufficient for this 10-item dataset and avoids an extra dependency.
 - **300 ms debounce** on input
 - **URL sync**: updates `?q=searchterm` in the URL without page reload; reads `?q=` on open (so README badge links like `/?q=react` work)
 - **Category/type filter chips**: All · Projects · Web · AI · EdTech · Pages
@@ -70,9 +70,9 @@ All page sections already had the correct `id` attributes:
 
 ## Manual Steps Required
 
-- [ ] **og:image / Twitter image**: upload a 1200×630 social preview image to `public/og-image.jpg` in the portfolio repo. Until then, the og:image tag will return a 404 (harmless but not ideal for social sharing previews).
+- [x] **og:image / Twitter image**: a branded SVG social preview card (`public/og-image.svg`, 1200×630) has been committed. The og:image and twitter:image tags now point to this file. If you later want a pixel-perfect raster version, replace it with a 1200×630 JPEG at `public/og-image.jpg` and update the two `og:image` / `twitter:image` tags in `index.html` accordingly.
 - [ ] **Bedo Academy screenshot**: capture a screenshot of `https://bedo-academy-7unk.vercel.app/` and save it as `src/assets/bedo_academy_preview.jpg` if you want it used in the search results or projects data.
-- [ ] **Ethiopian Birr Recognition screenshot**: add as `src/assets/birr_recognition_preview.jpg` if you have one.
+- [ ] **Ethiopian Birr Recognition screenshot**: add as `src/assets/birr_recognition_preview.jpg` if you have one. The README project card for this project now links to `https://github.com/Shelema-bot/ethiopian-birr-recognition` — update this URL once the repo is public with its real name.
 - [ ] **Contact email audit**: the footer currently uses `shelemaagari@gmail.com` (the real one found in the existing Footer component). No change needed unless you want a different address.
 - [ ] **Enable Actions write permissions** in the `Shelema-bot/Shelema-bot` repo settings (Settings → Actions → General → Workflow permissions → Read and write).
 - [ ] **Deploy**: push the portfolio changes to GitHub; Vercel will auto-deploy.
