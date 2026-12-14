@@ -377,7 +377,7 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 <br/>
 
 <!-- LAST_UPDATED:START -->
-*Last updated: Sun, 13 Dec 2026 10:58:39 GMT*
+*Last updated: Mon, 14 Dec 2026 11:45:58 GMT*
 <!-- LAST_UPDATED:END -->
 
 <br/>
