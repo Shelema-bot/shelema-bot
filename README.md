@@ -286,6 +286,7 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 <!-- REPOS:START -->
 | Repository | Description | Stars | Last Updated |
 |---|---|---|---|
+| [Ethiopian-Birr-Recognition](https://github.com/Shelema-bot/Ethiopian-Birr-Recognition) | recognize ethiopian birr | ⭐ 0 | 2026-12-17 |
 | [shelema-bot](https://github.com/Shelema-bot/shelema-bot) | — | ⭐ 0 | 2026-12-09 |
 | [portfolio](https://github.com/Shelema-bot/portfolio) | my portfolio | ⭐ 1 | 2026-12-09 |
 | [tech-electronics-ecommerce](https://github.com/Shelema-bot/tech-electronics-ecommerce) | interprnourship project | ⭐ 1 | 2026-12-09 |
@@ -377,7 +378,7 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 <br/>
 
 <!-- LAST_UPDATED:START -->
-*Last updated: Thu, 17 Dec 2026 04:01:38 GMT*
+*Last updated: Fri, 18 Dec 2026 03:24:20 GMT*
 <!-- LAST_UPDATED:END -->
 
 <br/>
