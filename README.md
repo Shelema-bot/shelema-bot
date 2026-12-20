@@ -286,10 +286,10 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 <!-- REPOS:START -->
 | Repository | Description | Stars | Last Updated |
 |---|---|---|---|
-| [Ethiopian-Birr-Recognition](https://github.com/Shelema-bot/Ethiopian-Birr-Recognition) | recognize ethiopian birr | ⭐ 0 | 2026-12-17 |
-| [shelema-bot](https://github.com/Shelema-bot/shelema-bot) | — | ⭐ 0 | 2026-12-09 |
-| [portfolio](https://github.com/Shelema-bot/portfolio) | my portfolio | ⭐ 1 | 2026-12-09 |
-| [tech-electronics-ecommerce](https://github.com/Shelema-bot/tech-electronics-ecommerce) | interprnourship project | ⭐ 1 | 2026-12-09 |
+| [tech-electronics-ecommerce](https://github.com/Shelema-bot/tech-electronics-ecommerce) | interprnourship project | ⭐ 2 | 2026-12-19 |
+| [Ethiopian-Birr-Recognition](https://github.com/Shelema-bot/Ethiopian-Birr-Recognition) | recognize ethiopian birr | ⭐ 1 | 2026-12-19 |
+| [shelema-bot](https://github.com/Shelema-bot/shelema-bot) | — | ⭐ 1 | 2026-12-19 |
+| [portfolio](https://github.com/Shelema-bot/portfolio) | my portfolio | ⭐ 2 | 2026-12-19 |
 <!-- REPOS:END -->
 
 ---
@@ -378,7 +378,7 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 <br/>
 
 <!-- LAST_UPDATED:START -->
-*Last updated: Sat, 19 Dec 2026 03:18:24 GMT*
+*Last updated: Sun, 20 Dec 2026 02:58:58 GMT*
 <!-- LAST_UPDATED:END -->
 
 <br/>
