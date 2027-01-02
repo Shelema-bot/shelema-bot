@@ -286,7 +286,7 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 <!-- REPOS:START -->
 | Repository | Description | Stars | Last Updated |
 |---|---|---|---|
-| [fruit-image-classification-cnn](https://github.com/Shelema-bot/fruit-image-classification-cnn) | Fruit Image Classification using CNN with a Streamlit web interface, live camera recognition, YOLOv8 fruit detection, and nutrition information. | ⭐ 0 | 2026-12-31 |
+| [fruit-image-classification-cnn](https://github.com/Shelema-bot/fruit-image-classification-cnn) | Fruit Image Classification using CNN with a Streamlit web interface, live camera recognition, YOLOv8 fruit detection, and nutrition information. | ⭐ 0 | 2027-01-01 |
 | [portfolio](https://github.com/Shelema-bot/portfolio) | my portfolio | ⭐ 2 | 2026-12-30 |
 | [shelema-smart-bot](https://github.com/Shelema-bot/shelema-smart-bot) | — | ⭐ 1 | 2026-12-26 |
 | [tech-electronics-ecommerce](https://github.com/Shelema-bot/tech-electronics-ecommerce) | interprnourship project | ⭐ 2 | 2026-12-19 |
@@ -380,7 +380,7 @@ Outside web development, I explore **computer vision** — I've worked on Ethiop
 <br/>
 
 <!-- LAST_UPDATED:START -->
-*Last updated: Fri, 01 Jan 2027 04:48:01 GMT*
+*Last updated: Sat, 02 Jan 2027 04:16:05 GMT*
 <!-- LAST_UPDATED:END -->
 
 <br/>
